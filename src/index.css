@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* You can still keep your custom body styles below if you want */
+@layer base {
+  body {
+    @apply bg-slate-950 text-white antialiased;
+  }
+}
